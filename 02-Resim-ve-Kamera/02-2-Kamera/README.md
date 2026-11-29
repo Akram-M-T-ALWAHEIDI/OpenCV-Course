@@ -8,4 +8,4 @@ Bu uygulama önce bir resim açıp görüntü bilgilerini gösterir. Daha sonra 
 python d02-2.py
 ```
 
-Kamera erişim izni gereklidir. Gerekli kütüphaneler için ana klasördeki [requirements.txt](../../../requirements.txt) dosyasına bakın. Kodun kaynağı [KAYNAK.md](../../../KAYNAK.md) içinde belirtilmiştir.
+Kamera erişim izni gereklidir. Gerekli kütüphaneler için ana klasördeki [requirements.txt](../../requirements.txt) dosyasına bakın. Kodun kaynağı [KAYNAK.md](../../KAYNAK.md) içinde belirtilmiştir.
