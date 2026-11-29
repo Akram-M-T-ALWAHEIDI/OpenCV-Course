@@ -11,7 +11,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [02-Resim-ve-Kamera](02-Resim-ve-Kamera/README.md) | Resim okuma ve kameradan görüntü alma |
 | [03-ROI-Rotation-Zoom](03-ROI-Rotation-Zoom/README.md) | ROI, bulanıklaştırma, döndürme ve zoom |
 | [04-Canli-Filigran](04-Canli-Filigran/README.md) | Canlı görüntüye filigran ve parlaklık ayarı |
-| [05-Video-Processing](05-Video-Processing/README.md) | Kenar algılama ve video kaydetme |
+| [05-Video-Processing](05-Video-Processing/README.md) | Kenar algılama ve video kaydetme |\n| [06-Histogram-Analizi](06-Histogram-Analizi/README.md) | Histogram, parlaklık ve kontrast analizi |
 
 ## Kurulum
 
