@@ -1,0 +1,37 @@
+# OpenCV ile Bilgisayarlı Görü Uygulamaları
+
+Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre düzenler. Her uygulamanın bulunduğu klasörde, programın amacını ve çalıştırma komutunu açıklayan ayrı bir README dosyası vardır.
+
+## İçerik
+
+| Klasör | Konu |
+|---|---|
+| [00-Kurulum](00-Kurulum/README.md) | Python ve kütüphane sürümlerini kontrol etme |
+| [01-Dijital-Goruntu](01-Dijital-Goruntu/README.md) | Dijital görüntünün yapısı ve renk kanalları |
+| [02-Resim-ve-Kamera](02-Resim-ve-Kamera/README.md) | Resim okuma ve kameradan görüntü alma |
+| [03-ROI-Rotation-Zoom](03-ROI-Rotation-Zoom/README.md) | ROI, bulanıklaştırma, döndürme ve zoom |
+| [04-Canli-Filigran](04-Canli-Filigran/README.md) | Canlı görüntüye filigran ve parlaklık ayarı |
+| [05-Video-Processing](05-Video-Processing/README.md) | Kenar algılama ve video kaydetme |
+
+## Kurulum
+
+Python 3 kurulu olmalıdır. Gerekli kütüphaneleri yüklemek için:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Çalıştırma
+
+İlgili klasöre girip Python dosyasını çalıştırın. Örneğin:
+
+```bash
+cd 01-Dijital-Goruntu
+python d01.py
+```
+
+Kamera kullanan uygulamalar için bilgisayarda çalışan ve erişim izni verilmiş bir kamera gerekir. Görüntü/video dosyası isteyen uygulamalarda dosya yolu kodda belirtilmiştir; dosya yoksa bazı programlar örnek görüntü oluşturur.
+
+## Kaynak
+
+Uygulama kodları ders kapsamında kullanılan kaynak depodan alınmıştır. Kaynak bağlantısı ve dosya bilgileri için [KAYNAK.md](KAYNAK.md) dosyasına bakabilirsiniz.
