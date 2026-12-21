@@ -26,6 +26,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [17-Goruntu-Isleme-Atolye-Arayuzu](17-Goruntu-Isleme-Atolye-Arayuzu/README.md) | Video/kamera arayüzü, ROI bölgeleri, görüntü ayarları ve kayıt |
 | [18-KVKK-Maskeleme](18-KVKK-Maskeleme/README.md) | Yüz ve plaka adayı tespiti, blur/mozaik/kapama ile maskeleme |
 | [19-Su-Ustu-Hedef-Tespiti](19-Su-Ustu-Hedef-Tespiti/README.md) | Su yüzeyinde renk ve hareket analiziyle hedef adayı tespiti |
+| [20-Otonom-Karar-Destek-Sistemi](20-Otonom-Karar-Destek-Sistemi/README.md) | Hedef takibi, karar önerisi, hız/mesafe tahmini, yasak bölge alarmı ve telemetri |
 
 ## Kurulum
 
