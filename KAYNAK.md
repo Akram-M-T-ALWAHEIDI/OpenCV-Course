@@ -1,6 +1,6 @@
 # Kaynak Bilgisi
 
-Bu depodaki yedi Python uygulaması, aşağıdaki herkese açık ders deposundaki dosyalardan alınmıştır:
+Bu depodaki ilk yedi Python uygulaması, aşağıdaki herkese açık ders deposundaki dosyalardan alınmıştır:
 
 - Kaynak depo: https://github.com/fatmaakcan/OpenCV-ile-Bilgisayarli-Goru-Uygulamalari
 - Kaynak dalı: `main`
@@ -17,4 +17,15 @@ Bu depodaki yedi Python uygulaması, aşağıdaki herkese açık ders deposundak
 | `04-Canli-Filigran/d04.py` | `d04.py` |
 | `05-Video-Processing/d05.py` | `d05.py` |
 
-Python dosyalarının kod içeriği kaynak dosyalarla aynı tutulmuştur. Bu depo, kaynak deponun bir Fork'u değildir; dosyalar bu depoya ayrı bir depo olarak eklenmiştir.
+Bu yedi Python dosyasının kod içeriği kaynak dosyalarla aynı tutulmuştur. Bu depo, kaynak deponun bir Fork'u değildir; dosyalar bu depoya ayrı bir depo olarak eklenmiştir.
+
+## Yardımcı dosyalar ve uygulama çıktıları
+
+Ders uygulamalarının çalışması sırasında oluşturulan örnek çıktı dosyaları `ciktilar/` klasöründe saklanır. Bu JSON dosyaları dış kaynak kodu değildir; ilgili uygulamalardan alınan örnek çıktı kayıtlarıdır.
+
+| Dosya | Açıklama |
+|---|---|
+| `ciktilar/telemetri.json` | 20. dersteki karar destek uygulamasının telemetri örnek çıktısı |
+| `ciktilar/trafik_analizi.json` | 22. dersteki yol güvenliği analiz uygulamasının trafik analizi örnek çıktısı |
+
+Bu çıktı dosyalarındaki değerler örnek çalışma kayıtlarıdır; gerçek saha ölçümü veya doğrulanmış trafik verisi olarak değerlendirilmemelidir.
