@@ -28,6 +28,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [19-Su-Ustu-Hedef-Tespiti](19-Su-Ustu-Hedef-Tespiti/README.md) | Su yüzeyinde renk ve hareket analiziyle hedef adayı tespiti |
 | [20-Otonom-Karar-Destek-Sistemi](20-Otonom-Karar-Destek-Sistemi/README.md) | Hedef takibi, karar önerisi, hız/mesafe tahmini, yasak bölge alarmı ve telemetri |
 | [21-YOLOv8-Canli-Tespit](21-YOLOv8-Canli-Tespit/README.md) | YOLOv8 ile canlı nesne tespiti, güven eşiği ve model hızı karşılaştırması |
+| [22-Gercek-Zamanli-Yol-Guvenligi-Analizi](22-Gercek-Zamanli-Yol-Guvenligi-Analizi/README.md) | YOLOv8 ve ByteTrack ile araç takibi, şerit yoğunluğu ve JSON raporu |
 
 ## Kurulum
 
