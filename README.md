@@ -15,6 +15,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [06-Histogram-Analizi](06-Histogram-Analizi/README.md) | Histogram, parlaklık ve kontrast analizi |
 | [07-Kontrast-Gelistirme](07-Kontrast-Gelistirme/README.md) | Kontrast geliştirme, histogram eşitleme ve CLAHE |
 | [08-Canli-Histogram](08-Canli-Histogram/README.md) | Kamerada canlı histogram ve görüntü iyileştirme |
+| [09-Gurultu-ve-Filtreleme](09-Gurultu-ve-Filtreleme/README.md) | Gaussian ve tuz-biber gürültüsü, filtre karşılaştırması ve PSNR |
 
 ## Kurulum
 
