@@ -16,9 +16,10 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [07-Kontrast-Gelistirme](07-Kontrast-Gelistirme/README.md) | Kontrast geliştirme, histogram eşitleme ve CLAHE |
 | [08-Canli-Histogram](08-Canli-Histogram/README.md) | Kamerada canlı histogram ve görüntü iyileştirme |
 | [09-Gurultu-ve-Filtreleme](09-Gurultu-ve-Filtreleme/README.md) | Gaussian ve tuz-biber gürültüsü, filtre karşılaştırması ve PSNR |
-| [10-Canli-Gurultu-Temizleme](10-Canli-Gurultu-Temizleme/README.md) | Canlı görüntüde gürültü filtreleri, keskinlik ve FPS ölçümü 
+| [10-Canli-Gurultu-Temizleme](10-Canli-Gurultu-Temizleme/README.md) | Canlı görüntüde gürültü filtreleri, keskinlik ve FPS ölçümü |
 | [11-Kenar-Algilama](11-Kenar-Algilama/README.md) | Gaussian Blur, Sobel ve Canny ile kenar algılama |
 | [12-Adaptif-Esikleme](12-Adaptif-Esikleme/README.md) | Sabit, Otsu ve adaptif eşikleme yöntemlerinin karşılaştırılması |
+| [13-Morfolojik-Islemler](13-Morfolojik-Islemler/README.md) | Aşınma, genişleme, açma ve kapama işlemleriyle maske temizleme |
 
 ## Kurulum
 
