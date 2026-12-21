@@ -20,6 +20,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [11-Kenar-Algilama](11-Kenar-Algilama/README.md) | Gaussian Blur, Sobel ve Canny ile kenar algılama |
 | [12-Adaptif-Esikleme](12-Adaptif-Esikleme/README.md) | Sabit, Otsu ve adaptif eşikleme yöntemlerinin karşılaştırılması |
 | [13-Morfolojik-Islemler](13-Morfolojik-Islemler/README.md) | Aşınma, genişleme, açma ve kapama işlemleriyle maske temizleme |
+| [14-Renk-Maskesi-Morfoloji](14-Renk-Maskesi-Morfoloji/README.md) | HSV ile renk maskesi oluşturma ve morfolojik işlemlerle maske temizleme |
 
 ## Kurulum
 
