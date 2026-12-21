@@ -24,6 +24,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [15-Kontur-Bounding-Box-Centroid](15-Kontur-Bounding-Box-Centroid/README.md) | Kontur bulma, alan filtresi, Bounding Box ve Centroid hesaplama |
 | [16-Nesne-Takibi-Cizgi-Sayimi](16-Nesne-Takibi-Cizgi-Sayimi/README.md) | Nesneleri ID ile takip etme, hareket izi ve çizgi geçiş sayımı |
 | [17-Goruntu-Isleme-Atolye-Arayuzu](17-Goruntu-Isleme-Atolye-Arayuzu/README.md) | Video/kamera arayüzü, ROI bölgeleri, görüntü ayarları ve kayıt |
+| [18-KVKK-Maskeleme](18-KVKK-Maskeleme/README.md) | Yüz ve plaka adayı tespiti, blur/mozaik/kapama ile maskeleme |
 
 ## Kurulum
 
