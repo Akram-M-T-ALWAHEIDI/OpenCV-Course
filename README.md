@@ -25,6 +25,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [16-Nesne-Takibi-Cizgi-Sayimi](16-Nesne-Takibi-Cizgi-Sayimi/README.md) | Nesneleri ID ile takip etme, hareket izi ve çizgi geçiş sayımı |
 | [17-Goruntu-Isleme-Atolye-Arayuzu](17-Goruntu-Isleme-Atolye-Arayuzu/README.md) | Video/kamera arayüzü, ROI bölgeleri, görüntü ayarları ve kayıt |
 | [18-KVKK-Maskeleme](18-KVKK-Maskeleme/README.md) | Yüz ve plaka adayı tespiti, blur/mozaik/kapama ile maskeleme |
+| [19-Su-Ustu-Hedef-Tespiti](19-Su-Ustu-Hedef-Tespiti/README.md) | Su yüzeyinde renk ve hareket analiziyle hedef adayı tespiti |
 
 ## Kurulum
 
