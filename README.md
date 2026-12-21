@@ -30,6 +30,10 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [21-YOLOv8-Canli-Tespit](21-YOLOv8-Canli-Tespit/README.md) | YOLOv8 ile canlı nesne tespiti, güven eşiği ve model hızı karşılaştırması |
 | [22-Gercek-Zamanli-Yol-Guvenligi-Analizi](22-Gercek-Zamanli-Yol-Guvenligi-Analizi/README.md) | YOLOv8 ve ByteTrack ile araç takibi, şerit yoğunluğu ve JSON raporu |
 
+## Çıktılar
+
+Uygulamaların oluşturduğu JSON raporları ve diğer çıktı dosyaları, ders klasörlerinin dışında bulunan [ciktilar](ciktilar/README.md) klasöründe saklanır.
+
 ## Kurulum
 
 Python 3 kurulu olmalıdır. Gerekli kütüphaneleri yüklemek için:
