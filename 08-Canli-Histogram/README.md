@@ -21,7 +21,7 @@ Bu uygulama, kameradan veya yedek videodan alınan görüntünün histogramını
 ## Gerekli dosyalar
 
 - `d08-canli-histogram.py`: Ana uygulama.
-- `d03_01_histogram_analizi.py`: Histogram çizimi ve teşhis fonksiyonları.
+- `d03_01_histogram_analizi.py`: Histogram çizimi ve teşhis fonksiyonları. Yardımcı dosya bu klasörde bulunduğu için uygulama doğrudan çalıştırılabilir.
 
 ## Çalıştırma
 
