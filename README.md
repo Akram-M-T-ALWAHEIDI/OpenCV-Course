@@ -21,6 +21,7 @@ Bu depo, OpenCV derslerinde kullanılan uygulamaları konu başlıklarına göre
 | [12-Adaptif-Esikleme](12-Adaptif-Esikleme/README.md) | Sabit, Otsu ve adaptif eşikleme yöntemlerinin karşılaştırılması |
 | [13-Morfolojik-Islemler](13-Morfolojik-Islemler/README.md) | Aşınma, genişleme, açma ve kapama işlemleriyle maske temizleme |
 | [14-Renk-Maskesi-Morfoloji](14-Renk-Maskesi-Morfoloji/README.md) | HSV ile renk maskesi oluşturma ve morfolojik işlemlerle maske temizleme |
+| [15-Kontur-Bounding-Box-Centroid](15-Kontur-Bounding-Box-Centroid/README.md) | Kontur bulma, alan filtresi, Bounding Box ve Centroid hesaplama |
 
 ## Kurulum
 
