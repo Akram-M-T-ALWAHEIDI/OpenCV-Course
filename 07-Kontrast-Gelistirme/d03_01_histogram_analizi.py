@@ -36,3 +36,19 @@ def ornek_uret(tip):
     if tip == "dusuk_kontrast":
         return cv2.convertScaleAbs(temel, alpha=0.30, beta=95)
     return temel
+
+
+def histogram_yorumla(gri):
+    ort = gri.mean()
+    std = gri.std()
+
+    if ort < 70:
+        teshis = "KARANLIK - az pozlanmis"
+    elif ort > 185:
+        teshis = "PARLAK - yanmis olabilir"
+    elif std < 40:
+        teshis = "DUSUK KONTRAST - puslu"
+    else:
+        teshis = "IYI POZLANMIS"
+
+    return teshis, ort, std
